@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "4284e9d924b543b8ac47",
+  "position": {
+    "x": 20,
+    "y": 530,
+    "z": 53000,
+    "width": 1240,
+    "height": 170,
+    "tabOrder": 53000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "ma_forecast.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "fiscal_year"
+                }
+              },
+              "queryRef": "ma_forecast.fiscal_year",
+              "nativeQueryRef": "fiscal_year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "ma_forecast.period",
+              "nativeQueryRef": "period"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "standalone_eps"
+                }
+              },
+              "queryRef": "ma_forecast.standalone_eps",
+              "nativeQueryRef": "standalone_eps"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "proforma_eps"
+                }
+              },
+              "queryRef": "ma_forecast.proforma_eps",
+              "nativeQueryRef": "proforma_eps"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "eps_impact"
+                }
+              },
+              "queryRef": "ma_forecast.eps_impact",
+              "nativeQueryRef": "eps_impact"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "roic"
+                }
+              },
+              "queryRef": "ma_forecast.roic",
+              "nativeQueryRef": "roic"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "economic_profit_cr"
+                }
+              },
+              "queryRef": "ma_forecast.economic_profit_cr",
+              "nativeQueryRef": "economic_profit_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma_forecast"
+                    }
+                  },
+                  "Property": "cash_shortfall_cr"
+                }
+              },
+              "queryRef": "ma_forecast.cash_shortfall_cr",
+              "nativeQueryRef": "cash_shortfall_cr"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'M&A forecast | hypothetical; FY27 H2 target contribution'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

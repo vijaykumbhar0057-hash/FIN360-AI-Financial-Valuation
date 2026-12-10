@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "51fbcde78d6141ec8d93",
+  "position": {
+    "x": 650,
+    "y": 255,
+    "z": 33000,
+    "width": 610,
+    "height": 245,
+    "tabOrder": 33000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listed_stakes"
+                    }
+                  },
+                  "Property": "company"
+                }
+              },
+              "queryRef": "listed_stakes.company",
+              "nativeQueryRef": "company",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listed_stakes"
+                    }
+                  },
+                  "Property": "Listed Gross Stake Cr"
+                }
+              },
+              "queryRef": "listed_stakes.Listed Gross Stake Cr",
+              "nativeQueryRef": "Listed Gross Stake Cr"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "listed_stakes"
+                  }
+                },
+                "Property": "Listed Gross Stake Cr"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Listed stakes | gross historical value proxy, INR Cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

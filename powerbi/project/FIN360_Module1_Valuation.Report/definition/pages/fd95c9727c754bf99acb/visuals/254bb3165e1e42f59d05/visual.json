@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "254bb3165e1e42f59d05",
+  "position": {
+    "x": 770,
+    "y": 145,
+    "z": 68000,
+    "width": 490,
+    "height": 350,
+    "tabOrder": 68000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "source_id"
+                }
+              },
+              "queryRef": "sources.source_id",
+              "nativeQueryRef": "source_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "source"
+                }
+              },
+              "queryRef": "sources.source",
+              "nativeQueryRef": "source"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "evidence"
+                }
+              },
+              "queryRef": "sources.evidence",
+              "nativeQueryRef": "evidence"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "url"
+                }
+              },
+              "queryRef": "sources.url",
+              "nativeQueryRef": "url"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Source register | inherited disclosures and assumptions'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

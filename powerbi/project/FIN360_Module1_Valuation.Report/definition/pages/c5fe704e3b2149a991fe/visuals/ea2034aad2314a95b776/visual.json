@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "ea2034aad2314a95b776",
+  "position": {
+    "x": 20,
+    "y": 525,
+    "z": 44000,
+    "width": 1240,
+    "height": 175,
+    "tabOrder": 44000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_inputs"
+                    }
+                  },
+                  "Property": "driver"
+                }
+              },
+              "queryRef": "risk_inputs.driver",
+              "nativeQueryRef": "driver"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_inputs"
+                    }
+                  },
+                  "Property": "mean"
+                }
+              },
+              "queryRef": "risk_inputs.mean",
+              "nativeQueryRef": "mean"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_inputs"
+                    }
+                  },
+                  "Property": "stddev"
+                }
+              },
+              "queryRef": "risk_inputs.stddev",
+              "nativeQueryRef": "stddev"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_inputs"
+                    }
+                  },
+                  "Property": "minimum"
+                }
+              },
+              "queryRef": "risk_inputs.minimum",
+              "nativeQueryRef": "minimum"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_inputs"
+                    }
+                  },
+                  "Property": "maximum"
+                }
+              },
+              "queryRef": "risk_inputs.maximum",
+              "nativeQueryRef": "maximum"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_inputs"
+                    }
+                  },
+                  "Property": "factor_loading"
+                }
+              },
+              "queryRef": "risk_inputs.factor_loading",
+              "nativeQueryRef": "factor_loading"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Simulation inputs | illustrative assumptions, mixed units'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

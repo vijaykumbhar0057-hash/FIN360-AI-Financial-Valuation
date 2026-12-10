@@ -1,0 +1,165 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "07fcdb90b1894ecc8bc3",
+  "position": {
+    "x": 20,
+    "y": 500,
+    "z": 8000,
+    "width": 1240,
+    "height": 200,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "valuation.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "probability"
+                }
+              },
+              "queryRef": "valuation.probability",
+              "nativeQueryRef": "probability"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "sotp_price"
+                }
+              },
+              "queryRef": "valuation.sotp_price",
+              "nativeQueryRef": "sotp_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "comps_price"
+                }
+              },
+              "queryRef": "valuation.comps_price",
+              "nativeQueryRef": "comps_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "reference_price"
+                }
+              },
+              "queryRef": "valuation.reference_price",
+              "nativeQueryRef": "reference_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "wacc"
+                }
+              },
+              "queryRef": "valuation.wacc",
+              "nativeQueryRef": "wacc"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "growth"
+                }
+              },
+              "queryRef": "valuation.growth",
+              "nativeQueryRef": "growth"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuation"
+                    }
+                  },
+                  "Property": "roic"
+                }
+              },
+              "queryRef": "valuation.roic",
+              "nativeQueryRef": "roic"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scenario valuations | 30 September 2026 retrospective model'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

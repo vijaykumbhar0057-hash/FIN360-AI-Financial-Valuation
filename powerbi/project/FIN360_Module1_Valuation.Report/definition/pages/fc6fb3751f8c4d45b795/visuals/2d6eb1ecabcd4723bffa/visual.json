@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "2d6eb1ecabcd4723bffa",
+  "position": {
+    "x": 20,
+    "y": 530,
+    "z": 62000,
+    "width": 1240,
+    "height": 170,
+    "tabOrder": 62000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "lbo_forecast.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "fiscal_year"
+                }
+              },
+              "queryRef": "lbo_forecast.fiscal_year",
+              "nativeQueryRef": "fiscal_year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "lbo_forecast.period",
+              "nativeQueryRef": "period"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "covenant_status"
+                }
+              },
+              "queryRef": "lbo_forecast.covenant_status",
+              "nativeQueryRef": "covenant_status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "dscr"
+                }
+              },
+              "queryRef": "lbo_forecast.dscr",
+              "nativeQueryRef": "dscr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "cfads_cr"
+                }
+              },
+              "queryRef": "lbo_forecast.cfads_cr",
+              "nativeQueryRef": "cfads_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "debt_service_cr"
+                }
+              },
+              "queryRef": "lbo_forecast.debt_service_cr",
+              "nativeQueryRef": "debt_service_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "cure_cr"
+                }
+              },
+              "queryRef": "lbo_forecast.cure_cr",
+              "nativeQueryRef": "cure_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_forecast"
+                    }
+                  },
+                  "Property": "leverage"
+                }
+              },
+              "queryRef": "lbo_forecast.leverage",
+              "nativeQueryRef": "leverage"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Hypothetical covenant review | FY27 H2 only'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
